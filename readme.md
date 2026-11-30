@@ -40,6 +40,8 @@
 
 # User Guide
 
+Detailed Guide - [Visit By Blog](https://blog.lemonstar.me/post/Meteor-Homepage) (Only in Chinese)
+
 ## Guide to Customise
 
 ### index.html
@@ -80,14 +82,14 @@ In the `<body>` part of every HTML file:
 
 Recommended customisation:
 
-[Line 19 ~ 31](static/js/JavaScript.js#L19-L31)
+[Line 17 ~ 29](static/js/JavaScript.js#L17-L29)
 
 Optional:
 
-+ [Line 199](static/js/JavaScript.js#L199) (Default Volume Tier)
-+ [Lines 440 to 460](static/js/JavaScript.js#L440-L460) (The Phases and emojis corresponding to the Weather code)
-+ [Lines 534 to 546](static/js/JavaScript.js#L534-L546) (Greetings)
-+ [Lines 576 to 623](static/js/JavaScript.js#L576-L623) (Positioning and weather service)
++ [Line 197](static/js/JavaScript.js#L197) (Default Volume Tier)
++ [Lines 438 to 458](static/js/JavaScript.js#L438-L458) (The Phases and emojis corresponding to the Weather code)
++ [Lines 532 to 544](static/js/JavaScript.js#L532-L544) (Greetings)
++ [Lines 574 to 621](static/js/JavaScript.js#L574-L621) (Positioning and weather service)
 
 ### css.css 
 

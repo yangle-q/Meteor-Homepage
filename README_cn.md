@@ -42,6 +42,8 @@
 
 # 使用指南
 
+详细指南 - [博客文章](https://blog.lemonstar.me/post/Meteor-Homepage)（仅限中文）
+
 ## 本地文件修改指南
 
 ### index.html
@@ -79,13 +81,13 @@
 ```
 ### JavaScript.js 
 
-建议修改：[19 ~ 31 行](static/js/JavaScript.js#L19-L31)
+建议修改：[17 ~ 29 行](static/js/JavaScript.js#L17-L29)
 
 可选修改：
-+ [199 行](static/js/JavaScript.js#L199)（默认音量档位）
-+ [440 行 至 460 行](static/js/JavaScript.js#L440-L460)（天气代码对应的文字和图标）
-+ [534 行 至 546 行](static/js/JavaScript.js#L534-L546)（问候语）
-+ [576 行 至 623 行](static/js/JavaScript.js#L576-L623)（天气定位和服务依赖逻辑）
++ [197 行](static/js/JavaScript.js#L197)（默认音量档位）
++ [438 行 至 458 行](static/js/JavaScript.js#L438-L458)（天气代码对应的文字和图标）
++ [532 行 至 544 行](static/js/JavaScript.js#L532-L544)（问候语）
++ [574 行 至 621 行](static/js/JavaScript.js#L574-L621)（天气定位和服务依赖逻辑）
 
 ### css.css 
 

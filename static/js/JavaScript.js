@@ -14,8 +14,6 @@
 //You should have received a copy of the GNU Affero General Public License
 //along with this program.  If not, see https://www.gnu.org/licenses/.
 
-// General Variables
-
 // Requires Customise | 需要修改
 
 const birthday = new Date(2010, 7 ,7) 

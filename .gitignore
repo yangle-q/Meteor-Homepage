@@ -4,3 +4,4 @@ node_modules/
 .vscode/
 static/img/history
 main提交流程.txt
+*.code-workspace
