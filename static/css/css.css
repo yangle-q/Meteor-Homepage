@@ -22,18 +22,14 @@ along with this program.  If not, see https://www.gnu.org/licenses/.
 	--background-photo: url('../img/backgrounds/background-3.webp'); 
 	/* Light Mode: Use background-1 through background-10.webp, customizable.
 	浅色模式可用 background-1 ~ background-10.webp，可自定义 */
-
-	--mbti-color: #267A56; /* Your MBTI theme color | 你的 MBTI 主题色 */
 	--svg-color: #6587B8; /* State Circle Color - Light | 状态圈颜色 - 浅色 */
     --mpicon-opacity: 0.3; /* Bento box icon opacity - Light| 便当盒图标透明度 - 浅色 */
 }
 
 html.dark-mode {
-	--background-photo: url('../img/backgrounds/background-17.webp'); 
+	--background-photo: url('../img/backgrounds/background-13.webp'); 
 	/* Dark Mode: Use background-11 through background-20.webp, customizable.
 	 深色模式可用 background-11 ~ background-20.webp，可自定义 */
-
-	--mbti-color: #267A56; /* Your MBTI theme color | 你的 MBTI 主题色 */
 	--svg-color: #f5f5dc; /* State Circle Color - Dark | 状态圈颜色 - 深色 */
 	--mpicon-opacity: 0.4; /* Bento box icon opacity - Dark | 便当盒图标透明度 - 深色 */
 }
@@ -544,7 +540,7 @@ html.dark-mode .bold-color:hover {
 
 .bold-color-2 {
 	font-family: Bluenesia, Ubuntu;
-	background: linear-gradient(to left, #2980b9,#6dd5fa,#ffffff);
+	background: linear-gradient(to left, #45a4d1, #1e53a0);
 	background-clip: text;
 	-webkit-text-fill-color: transparent; }
 
@@ -655,8 +651,7 @@ html.dark-mode .bold-color-reverse {
 	font-size: 44px;
 	position: relative;
 	bottom: 74px;
-	left: 60px;
-	color: var(--mbti-color); }
+	left: 60px; }
 
 #learnmore-text {
 	position: relative;
@@ -1618,13 +1613,13 @@ footer ~ div,
 		margin: auto; }
 
 	.main {
-		height: auto;
+		height: fit-content;
 		width: 90vw;
 		margin: auto;
 		margin-top: 40px;
 		margin-bottom: 20px;
 		float: none;
-		overflow: hidden; }
+		overflow: auto; }
 
 	.projects > div {
 		height: 200px; }
@@ -1712,11 +1707,11 @@ footer ~ div,
 		display: block; }
 
 	.main {
-		height: auto;
+		height: fit-content;
 		margin: auto;
 		margin-top: 70px;
 		position: relative;
-		overflow: hidden; }
+		overflow: auto; }
 
 	.projects > div {
 		height: 200px; }
